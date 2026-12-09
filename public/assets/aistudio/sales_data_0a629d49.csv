@@ -1,0 +1,401 @@
+Order ID,Order Date,Region,Customer Segment,Category,Sub-Category,Product,Quantity,Unit Price,Discount,Sales,Profit
+ORD-0321,2025-01-02,Central,Home Office,Office Supplies,Paper,Copy Paper A4 (5 ream),2,22.99,0.1,41.38,9.05
+ORD-0103,2025-01-03,West,Consumer,Furniture,Tables,Study Table,3,175.39,0.2,420.94,36.78
+ORD-0379,2025-01-04,Central,Corporate,Technology,Phones,Smartphone Lite,4,322.24,0,1288.96,248.0
+ORD-0234,2025-01-07,East,Corporate,Furniture,Tables,Standing Desk,3,446.86,0.1,1206.52,145.69
+ORD-0344,2025-01-07,North,Corporate,Office Supplies,Paper,Copy Paper A4 (5 ream),4,23.36,0,93.44,15.82
+ORD-0335,2025-01-12,East,Consumer,Technology,Computers,Laptop Pro 14,2,1253.32,0.1,2255.98,371.34
+ORD-0354,2025-01-13,East,Home Office,Technology,Phones,Smartphone X1,1,673.19,0,673.19,151.29
+ORD-0232,2025-01-15,South,Consumer,Furniture,Tables,Standing Desk,6,472.35,0.05,2692.4,224.97
+ORD-0107,2025-01-16,South,Consumer,Technology,Computers,Tablet Mini,6,395.41,0,2372.46,453.04
+ORD-0078,2025-01-18,East,Home Office,Furniture,Tables,Study Table,1,174.02,0.05,165.32,17.91
+ORD-0267,2025-01-18,South,Consumer,Office Supplies,Storage,Label Organizer,5,19.33,0.2,77.32,20.2
+ORD-0017,2025-01-20,East,Consumer,Office Supplies,Storage,Label Organizer,1,19.72,0.05,18.73,4.99
+ORD-0375,2025-01-21,South,Corporate,Technology,Phones,Smartphone Lite,3,343.86,0.05,980.0,73.34
+ORD-0209,2025-01-24,South,Home Office,Furniture,Tables,Study Table,1,179.1,0.1,161.19,26.33
+ORD-0173,2025-01-28,West,Consumer,Technology,Accessories,USB-C Hub,4,48.49,0,193.96,26.14
+ORD-0327,2025-01-28,South,Home Office,Office Supplies,Art,Marker Set,6,14.56,0.05,82.99,18.37
+ORD-0399,2025-01-29,South,Consumer,Office Supplies,Paper,Notebook Pack,4,11.6,0,46.4,9.95
+ORD-0002,2025-01-31,Central,Consumer,Office Supplies,Storage,File Cabinet 3-Drawer,1,135.28,0,135.28,29.82
+ORD-0276,2025-01-31,South,Corporate,Office Supplies,Storage,Label Organizer,6,19.54,0.05,111.38,21.17
+ORD-0357,2025-01-31,South,Corporate,Furniture,Tables,Study Table,4,177.69,0.2,568.61,23.19
+ORD-0353,2025-02-01,North,Corporate,Furniture,Tables,Standing Desk,4,461.57,0.1,1661.65,132.97
+ORD-0358,2025-02-05,West,Corporate,Furniture,Tables,Standing Desk,5,464.37,0.15,1973.57,196.28
+ORD-0230,2025-02-08,East,Corporate,Technology,Computers,Tablet Mini,1,401.71,0.05,381.62,31.09
+ORD-0365,2025-02-08,Central,Corporate,Furniture,Chairs,Mesh Task Chair,1,183.95,0,183.95,2.53
+ORD-0046,2025-02-09,East,Corporate,Furniture,Chairs,Mesh Task Chair,1,187.76,0.15,159.6,18.47
+ORD-0160,2025-02-10,Central,Home Office,Furniture,Chairs,Ergo Office Chair,2,247.45,0.2,395.92,22.92
+ORD-0168,2025-02-14,West,Home Office,Office Supplies,Paper,Notebook Pack,4,12.21,0.05,46.4,6.84
+ORD-0249,2025-02-15,North,Consumer,Office Supplies,Paper,Copy Paper A4 (5 ream),4,23.36,0.1,84.1,12.06
+ORD-0148,2025-02-16,South,Corporate,Furniture,Tables,Study Table,2,187.67,0.1,337.81,-6.43
+ORD-0339,2025-02-17,North,Home Office,Technology,Phones,Smartphone X1,4,690.82,0.05,2625.12,236.31
+ORD-0252,2025-02-18,East,Home Office,Office Supplies,Storage,Label Organizer,3,19.33,0.2,46.39,11.93
+ORD-0373,2025-02-19,West,Corporate,Technology,Computers,Laptop Pro 14,4,1226.89,0.1,4416.8,1121.07
+ORD-0392,2025-02-20,North,Corporate,Furniture,Tables,Standing Desk,6,478.32,0.1,2582.93,385.91
+ORD-0030,2025-02-21,South,Consumer,Office Supplies,Storage,File Cabinet 3-Drawer,5,139.04,0.1,625.68,169.27
+ORD-0056,2025-02-21,South,Corporate,Technology,Phones,Smartphone Lite,5,342.73,0,1713.65,144.41
+ORD-0129,2025-02-21,South,Consumer,Office Supplies,Paper,Copy Paper A4 (5 ream),3,25.17,0,75.51,19.44
+ORD-0171,2025-02-23,North,Home Office,Office Supplies,Paper,Notebook Pack,6,12.45,0.1,67.23,14.18
+ORD-0320,2025-02-23,South,Corporate,Office Supplies,Art,Gel Pen Set,4,8.82,0.2,28.22,6.77
+ORD-0275,2025-02-24,Central,Home Office,Office Supplies,Paper,Notebook Pack,1,11.68,0.1,10.51,1.21
+ORD-0241,2025-02-26,North,Home Office,Technology,Computers,Tablet Mini,4,399.53,0,1598.12,241.89
+ORD-0009,2025-02-27,North,Consumer,Furniture,Chairs,Mesh Task Chair,2,194.77,0,389.54,19.57
+ORD-0395,2025-02-27,West,Consumer,Furniture,Tables,Study Table,5,171.22,0,856.1,95.81
+ORD-0254,2025-03-01,South,Corporate,Office Supplies,Paper,Notebook Pack,5,12.56,0.1,56.52,11.95
+ORD-0025,2025-03-04,South,Consumer,Technology,Computers,Laptop Pro 14,4,1179.73,0.2,3775.14,877.1
+ORD-0061,2025-03-05,North,Home Office,Furniture,Tables,Study Table,2,177.02,0.1,318.64,39.5
+ORD-0021,2025-03-07,South,Consumer,Technology,Phones,Smartphone X1,3,705.17,0,2115.51,224.29
+ORD-0179,2025-03-11,Central,Consumer,Office Supplies,Paper,Notebook Pack,5,12.01,0.15,51.04,15.19
+ORD-0265,2025-03-11,East,Consumer,Technology,Computers,Laptop Pro 14,6,1140.15,0,6840.9,1102.39
+ORD-0031,2025-03-12,North,Home Office,Office Supplies,Paper,Copy Paper A4 (5 ream),5,24.42,0,122.1,17.95
+ORD-0243,2025-03-12,South,Home Office,Furniture,Chairs,Ergo Office Chair,4,243.7,0,974.8,5.85
+ORD-0150,2025-03-15,North,Corporate,Furniture,Chairs,Mesh Task Chair,4,180.35,0.2,577.12,-15.15
+ORD-0330,2025-03-16,North,Consumer,Office Supplies,Paper,Notebook Pack,1,11.48,0.15,9.76,1.49
+ORD-0349,2025-03-18,South,Consumer,Furniture,Tables,Standing Desk,2,471.85,0,943.7,82.05
+ORD-0239,2025-03-21,Central,Consumer,Office Supplies,Storage,Label Organizer,5,18.17,0,90.85,19.04
+ORD-0186,2025-03-22,East,Corporate,Technology,Computers,Tablet Mini,4,418.75,0.15,1423.75,136.81
+ORD-0332,2025-03-22,East,Corporate,Furniture,Chairs,Mesh Task Chair,5,197.96,0,989.8,1.06
+ORD-0093,2025-03-24,Central,Corporate,Office Supplies,Storage,Label Organizer,5,19.74,0,98.7,24.37
+ORD-0278,2025-03-26,South,Home Office,Technology,Computers,Laptop Pro 14,3,1184.61,0,3553.83,770.39
+ORD-0172,2025-03-27,West,Consumer,Office Supplies,Paper,Notebook Pack,2,11.94,0.05,22.69,4.6
+ORD-0018,2025-03-29,Central,Consumer,Technology,Phones,Smartphone X1,6,721.09,0.1,3893.89,995.27
+ORD-0077,2025-03-29,South,Home Office,Technology,Computers,Laptop Pro 14,2,1187.78,0.2,1900.45,325.04
+ORD-0383,2025-03-29,Central,Consumer,Technology,Computers,Laptop Pro 14,6,1235.95,0.05,7044.91,1005.99
+ORD-0359,2025-03-31,Central,Consumer,Office Supplies,Storage,File Cabinet 3-Drawer,3,133.96,0.1,361.69,50.6
+ORD-0352,2025-04-04,North,Home Office,Technology,Accessories,Wireless Earbuds,6,135.04,0,810.24,112.83
+ORD-0038,2025-04-05,East,Consumer,Furniture,Tables,Standing Desk,6,474.12,0.1,2560.25,-54.23
+ORD-0356,2025-04-05,South,Home Office,Office Supplies,Storage,File Cabinet 3-Drawer,3,132.64,0,397.92,76.48
+ORD-0053,2025-04-06,South,Consumer,Office Supplies,Art,Marker Set,2,14.72,0.2,23.55,6.15
+ORD-0346,2025-04-06,East,Corporate,Technology,Computers,Tablet Mini,1,414.85,0,414.85,68.02
+ORD-0024,2025-04-07,West,Home Office,Furniture,Tables,Standing Desk,1,455.84,0.2,364.67,19.95
+ORD-0118,2025-04-10,North,Home Office,Office Supplies,Art,Gel Pen Set,6,8.59,0.2,41.23,10.63
+ORD-0125,2025-04-10,Central,Corporate,Furniture,Tables,Standing Desk,2,442.28,0.15,751.88,45.66
+ORD-0110,2025-04-13,North,Corporate,Technology,Accessories,Wireless Earbuds,4,131.5,0,526.0,126.6
+ORD-0374,2025-04-14,South,Corporate,Furniture,Tables,Study Table,4,181.7,0.15,617.78,66.37
+ORD-0071,2025-04-15,North,Home Office,Office Supplies,Art,Gel Pen Set,6,9.32,0.05,53.12,11.69
+ORD-0323,2025-04-16,South,Home Office,Technology,Computers,Laptop Pro 14,3,1244.68,0.05,3547.34,310.13
+ORD-0338,2025-04-16,Central,Consumer,Furniture,Chairs,Mesh Task Chair,5,193.21,0.2,772.84,12.12
+ORD-0294,2025-04-18,South,Corporate,Furniture,Chairs,Mesh Task Chair,3,196.95,0.1,531.76,-6.82
+ORD-0279,2025-04-20,East,Consumer,Furniture,Tables,Study Table,1,186.93,0,186.93,11.02
+ORD-0291,2025-04-22,Central,Consumer,Office Supplies,Art,Gel Pen Set,2,9.15,0.2,14.64,1.95
+ORD-0176,2025-04-24,West,Home Office,Technology,Computers,Tablet Mini,3,391.07,0,1173.21,81.6
+ORD-0177,2025-04-24,Central,Consumer,Office Supplies,Storage,File Cabinet 3-Drawer,4,139.5,0.15,474.3,107.38
+ORD-0367,2025-04-24,West,Home Office,Technology,Phones,Smartphone X1,5,731.19,0.05,3473.15,467.9
+ORD-0142,2025-04-28,Central,Home Office,Technology,Accessories,USB-C Hub,3,47.66,0.15,121.53,17.72
+ORD-0296,2025-04-28,South,Home Office,Technology,Accessories,Wireless Earbuds,1,130.91,0.05,124.36,24.3
+ORD-0336,2025-05-01,North,Corporate,Furniture,Chairs,Mesh Task Chair,1,194.8,0.05,185.06,4.51
+ORD-0086,2025-05-02,South,Home Office,Furniture,Chairs,Ergo Office Chair,5,251.65,0.1,1132.42,145.12
+ORD-0351,2025-05-03,Central,Consumer,Furniture,Tables,Study Table,1,184.51,0,184.51,5.69
+ORD-0140,2025-05-06,West,Home Office,Office Supplies,Art,Marker Set,4,15.56,0.05,59.13,17.04
+ORD-0092,2025-05-08,East,Home Office,Office Supplies,Storage,Label Organizer,4,18.63,0.2,59.62,10.76
+ORD-0198,2025-05-09,Central,Corporate,Furniture,Tables,Standing Desk,3,439.45,0.2,1054.68,66.62
+ORD-0190,2025-05-10,West,Home Office,Office Supplies,Storage,File Cabinet 3-Drawer,1,142.87,0,142.87,24.75
+ORD-0313,2025-05-10,South,Home Office,Furniture,Chairs,Mesh Task Chair,6,184.27,0,1105.62,124.14
+ORD-0213,2025-05-12,Central,Corporate,Office Supplies,Art,Gel Pen Set,1,8.89,0.1,8.0,2.38
+ORD-0199,2025-05-13,North,Home Office,Technology,Computers,Laptop Pro 14,4,1248.24,0.15,4244.02,301.68
+ORD-0366,2025-05-14,East,Consumer,Technology,Accessories,Wireless Earbuds,3,124.84,0.2,299.62,66.06
+ORD-0237,2025-05-17,East,Corporate,Office Supplies,Paper,Copy Paper A4 (5 ream),4,23.89,0,95.56,28.45
+ORD-0166,2025-05-21,Central,Home Office,Furniture,Chairs,Ergo Office Chair,2,243.92,0,487.84,62.26
+ORD-0220,2025-05-22,West,Home Office,Office Supplies,Art,Gel Pen Set,5,9.05,0,45.25,13.56
+ORD-0026,2025-05-24,North,Corporate,Technology,Computers,Tablet Mini,4,390.16,0,1560.64,171.61
+ORD-0303,2025-05-25,West,Corporate,Technology,Phones,Smartphone Lite,5,326.31,0.1,1468.39,128.59
+ORD-0144,2025-05-27,North,Consumer,Furniture,Chairs,Ergo Office Chair,5,246.53,0.2,986.12,-1.6
+ORD-0218,2025-06-01,North,Consumer,Technology,Computers,Tablet Mini,6,380.31,0,2281.86,569.65
+ORD-0016,2025-06-06,Central,Consumer,Office Supplies,Art,Gel Pen Set,3,9.04,0,27.12,6.94
+ORD-0029,2025-06-08,Central,Consumer,Furniture,Tables,Study Table,2,173.95,0.05,330.5,-6.05
+ORD-0247,2025-06-08,North,Consumer,Technology,Accessories,USB-C Hub,3,51.14,0,153.42,31.45
+ORD-0004,2025-06-09,East,Corporate,Furniture,Tables,Study Table,2,171.88,0.05,326.57,15.02
+ORD-0146,2025-06-09,West,Home Office,Office Supplies,Paper,Copy Paper A4 (5 ream),2,22.92,0.15,38.96,4.53
+ORD-0205,2025-06-11,Central,Consumer,Technology,Computers,Laptop Pro 14,4,1197.11,0.1,4309.6,434.43
+ORD-0100,2025-06-12,South,Consumer,Technology,Computers,Laptop Pro 14,3,1140.69,0.15,2908.76,411.87
+ORD-0362,2025-06-13,North,Consumer,Furniture,Tables,Standing Desk,1,466.2,0,466.2,10.86
+ORD-0200,2025-06-15,Central,Corporate,Technology,Accessories,Wireless Earbuds,3,125.46,0.2,301.1,75.12
+ORD-0042,2025-06-16,East,Corporate,Office Supplies,Paper,Copy Paper A4 (5 ream),2,22.86,0.1,41.15,10.18
+ORD-0120,2025-06-18,East,Consumer,Office Supplies,Art,Marker Set,3,15.7,0.1,42.39,6.74
+ORD-0240,2025-06-18,Central,Corporate,Office Supplies,Art,Gel Pen Set,3,8.95,0.15,22.82,5.39
+ORD-0069,2025-06-21,South,Corporate,Office Supplies,Storage,Label Organizer,5,19.88,0.15,84.49,20.59
+ORD-0202,2025-06-25,Central,Consumer,Office Supplies,Paper,Copy Paper A4 (5 ream),6,24.53,0.15,125.1,27.65
+ORD-0363,2025-06-27,East,Home Office,Office Supplies,Storage,Label Organizer,2,19.18,0,38.36,10.02
+ORD-0396,2025-06-27,West,Consumer,Office Supplies,Art,Gel Pen Set,2,9.3,0,18.6,2.79
+ORD-0131,2025-06-28,East,Consumer,Technology,Computers,Tablet Mini,1,413.62,0.2,330.9,28.58
+ORD-0132,2025-06-28,North,Home Office,Office Supplies,Storage,File Cabinet 3-Drawer,3,133.81,0,401.43,73.94
+ORD-0229,2025-06-29,West,Corporate,Office Supplies,Paper,Copy Paper A4 (5 ream),4,25.04,0,100.16,10.74
+ORD-0398,2025-07-01,East,Home Office,Furniture,Tables,Study Table,4,179.92,0.15,611.73,23.77
+ORD-0273,2025-07-03,West,Consumer,Office Supplies,Art,Gel Pen Set,3,9.42,0,28.26,6.14
+ORD-0277,2025-07-10,Central,Corporate,Office Supplies,Storage,Label Organizer,6,19.31,0.15,98.48,11.54
+ORD-0081,2025-07-16,Central,Home Office,Office Supplies,Art,Gel Pen Set,2,8.99,0.2,14.38,3.52
+ORD-0183,2025-07-24,Central,Corporate,Furniture,Chairs,Ergo Office Chair,1,259.79,0.05,246.8,18.04
+ORD-0228,2025-07-24,North,Home Office,Furniture,Tables,Study Table,3,175.16,0.05,499.21,-9.07
+ORD-0196,2025-07-25,Central,Home Office,Office Supplies,Paper,Copy Paper A4 (5 ream),2,24.7,0,49.4,5.2
+ORD-0387,2025-07-26,North,Consumer,Furniture,Chairs,Mesh Task Chair,6,195.31,0,1171.86,25.29
+ORD-0295,2025-07-31,West,Corporate,Furniture,Tables,Study Table,5,176.28,0.1,793.26,-8.31
+ORD-0311,2025-07-31,Central,Consumer,Office Supplies,Paper,Copy Paper A4 (5 ream),1,23.64,0.15,20.09,3.14
+ORD-0380,2025-07-31,North,Corporate,Technology,Phones,Smartphone X1,2,684.45,0.2,1095.12,83.65
+ORD-0010,2025-08-06,West,Consumer,Office Supplies,Art,Marker Set,6,14.84,0.1,80.14,22.67
+ORD-0225,2025-08-08,East,Consumer,Furniture,Tables,Study Table,2,174.9,0.15,297.33,24.5
+ORD-0299,2025-08-08,North,Home Office,Furniture,Tables,Standing Desk,2,470.58,0.05,894.1,117.79
+ORD-0003,2025-08-14,South,Home Office,Office Supplies,Art,Marker Set,4,14.67,0.15,49.88,13.66
+ORD-0369,2025-08-17,East,Consumer,Furniture,Chairs,Mesh Task Chair,6,194.94,0.15,994.19,45.41
+ORD-0067,2025-08-18,North,Consumer,Office Supplies,Paper,Notebook Pack,6,12.34,0,74.04,17.06
+ORD-0340,2025-08-18,East,Consumer,Office Supplies,Art,Marker Set,3,14.87,0,44.61,10.89
+ORD-0307,2025-08-19,West,Home Office,Furniture,Chairs,Mesh Task Chair,5,182.73,0.05,867.97,53.35
+ORD-0121,2025-08-20,Central,Corporate,Furniture,Chairs,Ergo Office Chair,6,253.34,0.2,1216.03,60.17
+ORD-0022,2025-08-23,South,Corporate,Technology,Computers,Laptop Pro 14,1,1242.12,0,1242.12,92.13
+ORD-0117,2025-08-24,East,Home Office,Office Supplies,Storage,Label Organizer,5,18.47,0.05,87.73,12.11
+ORD-0060,2025-08-25,West,Corporate,Technology,Phones,Smartphone X1,4,674.73,0.2,2159.14,221.94
+ORD-0130,2025-08-27,East,Consumer,Office Supplies,Paper,Copy Paper A4 (5 ream),3,24.69,0,74.07,16.24
+ORD-0105,2025-08-28,West,Corporate,Technology,Computers,Tablet Mini,4,391.75,0,1567.0,242.25
+ORD-0123,2025-08-28,East,Home Office,Furniture,Tables,Standing Desk,4,464.49,0,1857.96,294.74
+ORD-0154,2025-08-30,South,Home Office,Furniture,Tables,Standing Desk,1,447.8,0,447.8,2.1
+ORD-0033,2025-09-02,West,Corporate,Technology,Computers,Tablet Mini,3,384.27,0.1,1037.53,196.2
+ORD-0068,2025-09-02,South,Corporate,Technology,Phones,Smartphone X1,2,710.85,0.1,1279.53,221.09
+ORD-0328,2025-09-03,Central,Consumer,Furniture,Tables,Standing Desk,4,441.22,0.1,1588.39,111.05
+ORD-0248,2025-09-04,Central,Home Office,Office Supplies,Storage,File Cabinet 3-Drawer,2,133.45,0,266.9,28.48
+ORD-0268,2025-09-04,East,Corporate,Technology,Computers,Laptop Pro 14,2,1202.17,0.15,2043.69,455.83
+ORD-0226,2025-09-06,South,Consumer,Technology,Computers,Laptop Pro 14,1,1247.58,0.2,998.06,104.93
+ORD-0258,2025-09-06,South,Home Office,Office Supplies,Paper,Notebook Pack,6,12.24,0.15,62.42,11.19
+ORD-0207,2025-09-11,Central,Corporate,Technology,Accessories,USB-C Hub,2,46.8,0,93.6,23.31
+ORD-0309,2025-09-11,North,Corporate,Technology,Accessories,Wireless Earbuds,3,128.35,0,385.05,49.95
+ORD-0041,2025-09-13,West,Home Office,Technology,Accessories,Wireless Earbuds,6,127.11,0,762.66,131.16
+ORD-0113,2025-09-19,East,Home Office,Office Supplies,Storage,Label Organizer,6,19.76,0,118.56,22.89
+ORD-0076,2025-09-22,East,Home Office,Furniture,Chairs,Mesh Task Chair,3,196.19,0.05,559.14,61.64
+ORD-0193,2025-09-24,West,Consumer,Office Supplies,Paper,Notebook Pack,6,11.66,0.1,62.96,14.0
+ORD-0235,2025-09-25,North,Corporate,Office Supplies,Art,Gel Pen Set,6,9.17,0.05,52.27,5.88
+ORD-0382,2025-09-27,Central,Consumer,Technology,Accessories,Wireless Earbuds,4,125.95,0.1,453.42,103.11
+ORD-0088,2025-09-28,North,Consumer,Technology,Phones,Smartphone X1,6,675.03,0,4050.18,383.81
+ORD-0090,2025-09-28,West,Consumer,Furniture,Chairs,Ergo Office Chair,6,253.01,0.15,1290.35,202.24
+ORD-0122,2025-09-28,East,Home Office,Technology,Accessories,Wireless Earbuds,5,128.42,0,642.1,124.93
+ORD-0217,2025-09-29,Central,Corporate,Furniture,Chairs,Mesh Task Chair,6,190.47,0.15,971.4,111.01
+ORD-0381,2025-09-29,West,Corporate,Furniture,Tables,Study Table,1,179.79,0.2,143.83,1.0
+ORD-0091,2025-09-30,Central,Home Office,Office Supplies,Paper,Copy Paper A4 (5 ream),2,22.94,0,45.88,11.86
+ORD-0043,2025-10-01,West,Consumer,Office Supplies,Art,Gel Pen Set,2,8.65,0.2,13.84,3.8
+ORD-0099,2025-10-01,West,Consumer,Furniture,Chairs,Ergo Office Chair,5,259.65,0,1298.25,74.81
+ORD-0256,2025-10-02,North,Consumer,Office Supplies,Paper,Copy Paper A4 (5 ream),4,24.25,0.2,77.6,8.37
+ORD-0308,2025-10-02,West,Home Office,Office Supplies,Paper,Copy Paper A4 (5 ream),5,24.1,0.05,114.47,28.77
+ORD-0394,2025-10-03,West,Consumer,Office Supplies,Storage,Label Organizer,6,19.2,0.1,103.68,12.22
+ORD-0400,2025-10-03,North,Corporate,Office Supplies,Paper,Copy Paper A4 (5 ream),6,24.03,0.1,129.76,35.41
+ORD-0361,2025-10-04,East,Consumer,Office Supplies,Storage,Label Organizer,2,18.66,0,37.32,5.37
+ORD-0037,2025-10-06,East,Home Office,Technology,Computers,Laptop Pro 14,3,1164.3,0.15,2968.96,381.74
+ORD-0001,2025-10-09,Central,Consumer,Office Supplies,Paper,Copy Paper A4 (5 ream),2,23.13,0,46.26,5.57
+ORD-0116,2025-10-09,North,Home Office,Furniture,Chairs,Mesh Task Chair,1,195.9,0.15,166.51,20.92
+ORD-0388,2025-10-10,Central,Home Office,Furniture,Tables,Study Table,5,186.47,0.1,839.12,-23.1
+ORD-0391,2025-10-10,West,Consumer,Furniture,Chairs,Ergo Office Chair,4,251.94,0,1007.76,106.99
+ORD-0007,2025-10-12,East,Consumer,Technology,Phones,Smartphone Lite,4,339.99,0.2,1087.97,100.67
+ORD-0192,2025-10-13,Central,Corporate,Furniture,Tables,Study Table,2,170.51,0,341.02,2.46
+ORD-0222,2025-10-13,East,Corporate,Furniture,Chairs,Ergo Office Chair,5,242.15,0.05,1150.21,189.3
+ORD-0287,2025-10-15,Central,Home Office,Technology,Accessories,USB-C Hub,4,47.11,0.05,179.02,30.93
+ORD-0210,2025-10-16,West,Corporate,Furniture,Chairs,Ergo Office Chair,4,258.52,0.15,878.97,88.65
+ORD-0378,2025-10-16,Central,Corporate,Office Supplies,Art,Marker Set,3,14.39,0,43.17,7.71
+ORD-0161,2025-10-17,North,Home Office,Technology,Accessories,USB-C Hub,4,50.34,0.1,181.22,35.48
+ORD-0184,2025-10-20,North,Corporate,Furniture,Chairs,Ergo Office Chair,3,258.11,0,774.33,28.17
+ORD-0051,2025-10-21,East,Corporate,Office Supplies,Paper,Notebook Pack,2,12.34,0.1,22.21,4.92
+ORD-0149,2025-10-24,South,Consumer,Technology,Phones,Smartphone Lite,3,312.8,0,938.4,196.5
+ORD-0348,2025-10-26,East,Corporate,Furniture,Chairs,Ergo Office Chair,3,259.61,0.05,739.89,35.95
+ORD-0119,2025-10-30,Central,Corporate,Furniture,Chairs,Ergo Office Chair,3,246.9,0.2,592.56,6.02
+ORD-0187,2025-10-30,West,Corporate,Technology,Phones,Smartphone Lite,3,332.38,0.1,897.43,130.33
+ORD-0082,2025-10-31,Central,Consumer,Furniture,Chairs,Ergo Office Chair,2,241.02,0.05,457.94,-12.44
+ORD-0087,2025-11-01,Central,Home Office,Furniture,Tables,Study Table,5,175.52,0.1,789.84,74.41
+ORD-0246,2025-11-02,West,Consumer,Technology,Phones,Smartphone X1,4,714.31,0.2,2285.79,331.04
+ORD-0195,2025-11-04,South,Corporate,Furniture,Chairs,Mesh Task Chair,2,192.96,0.2,308.74,33.97
+ORD-0253,2025-11-04,South,Corporate,Furniture,Tables,Standing Desk,4,470.68,0,1882.72,121.82
+ORD-0204,2025-11-06,East,Corporate,Technology,Accessories,USB-C Hub,4,50.49,0,201.96,39.79
+ORD-0319,2025-11-06,North,Corporate,Furniture,Chairs,Ergo Office Chair,2,238.87,0.05,453.85,19.1
+ORD-0289,2025-11-07,West,Consumer,Office Supplies,Storage,File Cabinet 3-Drawer,2,141.21,0.05,268.3,65.21
+ORD-0044,2025-11-09,East,Corporate,Technology,Accessories,USB-C Hub,2,46.67,0,93.34,9.21
+ORD-0080,2025-11-10,North,Home Office,Office Supplies,Storage,Label Organizer,3,18.28,0,54.84,7.6
+ORD-0345,2025-11-11,West,Consumer,Technology,Computers,Tablet Mini,1,400.19,0,400.19,43.07
+ORD-0333,2025-11-14,North,Consumer,Office Supplies,Art,Gel Pen Set,6,9.21,0.1,49.73,13.39
+ORD-0342,2025-11-15,South,Corporate,Technology,Accessories,USB-C Hub,3,49.26,0,147.78,9.1
+ORD-0020,2025-11-16,Central,Corporate,Office Supplies,Art,Gel Pen Set,4,9.13,0.2,29.22,5.48
+ORD-0070,2025-11-16,South,Consumer,Technology,Computers,Laptop Pro 14,5,1247.92,0.2,4991.68,674.18
+ORD-0286,2025-11-18,West,Home Office,Office Supplies,Paper,Notebook Pack,2,12.56,0.1,22.61,3.58
+ORD-0350,2025-11-18,South,Corporate,Technology,Accessories,USB-C Hub,4,49.18,0,196.72,49.76
+ORD-0156,2025-11-20,East,Corporate,Office Supplies,Art,Marker Set,2,14.35,0.1,25.83,4.87
+ORD-0223,2025-11-21,East,Corporate,Office Supplies,Paper,Notebook Pack,4,12.07,0.05,45.87,13.16
+ORD-0329,2025-11-21,East,Home Office,Office Supplies,Paper,Notebook Pack,2,12.43,0.1,22.37,4.78
+ORD-0174,2025-11-23,South,Consumer,Furniture,Chairs,Ergo Office Chair,1,252.73,0.2,202.18,25.93
+ORD-0260,2025-11-24,South,Home Office,Furniture,Chairs,Mesh Task Chair,2,185.46,0.05,352.37,-7.35
+ORD-0159,2025-11-26,West,Consumer,Office Supplies,Art,Gel Pen Set,5,9.0,0.1,40.5,11.81
+ORD-0368,2025-11-27,West,Home Office,Technology,Accessories,USB-C Hub,2,50.14,0,100.28,14.78
+ORD-0215,2025-12-02,East,Home Office,Furniture,Chairs,Ergo Office Chair,5,240.6,0.05,1142.85,192.14
+ORD-0164,2025-12-03,Central,Consumer,Technology,Accessories,USB-C Hub,2,49.99,0.2,79.98,19.95
+ORD-0162,2025-12-04,Central,Consumer,Office Supplies,Storage,File Cabinet 3-Drawer,1,141.48,0.15,120.26,18.86
+ORD-0255,2025-12-05,North,Home Office,Technology,Accessories,Wireless Earbuds,6,134.45,0,806.7,185.08
+ORD-0292,2025-12-06,Central,Home Office,Office Supplies,Art,Marker Set,4,14.27,0,57.08,8.66
+ORD-0104,2025-12-07,South,Home Office,Furniture,Tables,Study Table,5,176.8,0.15,751.4,117.65
+ORD-0153,2025-12-08,Central,Consumer,Furniture,Tables,Standing Desk,2,459.48,0,918.96,-6.61
+ORD-0285,2025-12-09,East,Home Office,Furniture,Tables,Study Table,4,187.49,0.2,599.97,-1.66
+ORD-0167,2025-12-11,South,Home Office,Office Supplies,Art,Gel Pen Set,5,9.09,0,45.45,5.95
+ORD-0322,2025-12-18,South,Corporate,Furniture,Chairs,Ergo Office Chair,1,253.83,0.1,228.45,14.97
+ORD-0245,2025-12-23,South,Home Office,Office Supplies,Art,Gel Pen Set,1,9.44,0,9.44,1.69
+ORD-0163,2025-12-25,Central,Home Office,Furniture,Chairs,Ergo Office Chair,3,253.94,0.2,609.46,29.49
+ORD-0326,2025-12-26,North,Consumer,Technology,Computers,Tablet Mini,4,410.61,0.05,1560.32,170.94
+ORD-0062,2025-12-27,West,Home Office,Furniture,Tables,Standing Desk,3,475.22,0.1,1283.09,206.17
+ORD-0141,2025-12-27,West,Consumer,Technology,Accessories,USB-C Hub,1,49.04,0.15,41.68,3.79
+ORD-0133,2026-01-06,Central,Consumer,Technology,Accessories,USB-C Hub,5,47.08,0.15,200.09,32.17
+ORD-0212,2026-01-07,Central,Corporate,Furniture,Chairs,Ergo Office Chair,5,238.38,0.05,1132.31,80.23
+ORD-0048,2026-01-08,Central,Corporate,Office Supplies,Art,Gel Pen Set,4,9.4,0,37.6,10.68
+ORD-0189,2026-01-08,South,Home Office,Office Supplies,Art,Marker Set,5,15.27,0.2,61.08,17.75
+ORD-0300,2026-01-10,West,Home Office,Technology,Computers,Laptop Pro 14,3,1193.91,0,3581.73,402.84
+ORD-0315,2026-01-13,North,Home Office,Technology,Accessories,USB-C Hub,4,48.15,0.1,173.34,10.49
+ORD-0397,2026-01-13,North,Consumer,Furniture,Chairs,Mesh Task Chair,4,187.05,0.15,635.97,98.33
+ORD-0035,2026-01-14,East,Home Office,Furniture,Chairs,Ergo Office Chair,3,247.46,0,742.38,58.38
+ORD-0040,2026-01-14,East,Corporate,Technology,Computers,Laptop Pro 14,5,1156.81,0.15,4916.44,420.3
+ORD-0072,2026-01-15,West,Corporate,Technology,Accessories,USB-C Hub,1,49.72,0.15,42.26,2.64
+ORD-0111,2026-01-19,South,Consumer,Technology,Accessories,USB-C Hub,4,47.75,0,191.0,27.2
+ORD-0244,2026-01-19,West,Consumer,Office Supplies,Art,Marker Set,4,15.55,0.1,55.98,15.75
+ORD-0145,2026-01-21,East,Home Office,Office Supplies,Art,Gel Pen Set,4,8.86,0.1,31.9,5.55
+ORD-0050,2026-01-24,East,Corporate,Technology,Phones,Smartphone Lite,6,342.25,0.2,1642.8,300.8
+ORD-0066,2026-01-24,North,Home Office,Furniture,Tables,Study Table,3,174.57,0.1,471.34,-6.42
+ORD-0282,2026-01-25,South,Consumer,Office Supplies,Art,Gel Pen Set,2,8.79,0,17.58,2.7
+ORD-0136,2026-01-26,West,Consumer,Office Supplies,Art,Marker Set,5,14.69,0.15,62.43,12.56
+ORD-0360,2026-01-27,East,Home Office,Office Supplies,Art,Gel Pen Set,6,8.98,0.05,51.19,13.12
+ORD-0102,2026-01-28,North,Corporate,Technology,Accessories,Wireless Earbuds,2,129.11,0.15,219.49,51.77
+ORD-0047,2026-01-30,North,Home Office,Office Supplies,Art,Gel Pen Set,5,8.78,0,43.9,10.61
+ORD-0281,2026-01-30,Central,Consumer,Furniture,Chairs,Mesh Task Chair,1,187.37,0.05,178.0,22.4
+ORD-0185,2026-01-31,Central,Corporate,Furniture,Tables,Study Table,3,178.93,0,536.79,37.31
+ORD-0180,2026-02-01,North,Corporate,Furniture,Tables,Standing Desk,3,470.35,0.05,1340.5,55.52
+ORD-0224,2026-02-09,North,Corporate,Technology,Computers,Tablet Mini,3,390.64,0,1171.92,137.73
+ORD-0385,2026-02-09,Central,Home Office,Furniture,Tables,Standing Desk,6,459.1,0,2754.6,413.44
+ORD-0242,2026-02-10,North,Corporate,Furniture,Tables,Standing Desk,3,470.28,0,1410.84,120.86
+ORD-0108,2026-02-12,Central,Corporate,Furniture,Tables,Study Table,6,185.3,0,1111.8,156.17
+ORD-0128,2026-02-12,West,Consumer,Office Supplies,Storage,File Cabinet 3-Drawer,3,145.51,0,436.53,126.51
+ORD-0206,2026-02-13,South,Corporate,Furniture,Tables,Study Table,2,179.27,0.05,340.61,-2.98
+ORD-0055,2026-02-14,North,Corporate,Office Supplies,Storage,Label Organizer,2,19.3,0,38.6,3.9
+ORD-0028,2026-02-15,East,Corporate,Furniture,Tables,Standing Desk,1,453.44,0,453.44,75.75
+ORD-0097,2026-02-15,East,Consumer,Furniture,Tables,Study Table,5,178.19,0,890.95,29.32
+ORD-0270,2026-02-20,North,Home Office,Office Supplies,Paper,Copy Paper A4 (5 ream),4,24.13,0.1,86.87,9.66
+ORD-0325,2026-02-26,North,Consumer,Technology,Computers,Laptop Pro 14,5,1192.09,0.2,4768.36,493.28
+ORD-0098,2026-02-28,West,Home Office,Furniture,Chairs,Mesh Task Chair,1,189.35,0,189.35,17.9
+ORD-0251,2026-02-28,South,Home Office,Furniture,Chairs,Ergo Office Chair,3,238.07,0.05,678.5,108.36
+ORD-0126,2026-03-01,East,Consumer,Office Supplies,Art,Gel Pen Set,6,9.3,0,55.8,12.45
+ORD-0147,2026-03-01,West,Consumer,Furniture,Tables,Study Table,3,183.56,0,550.68,-3.98
+ORD-0389,2026-03-01,North,Consumer,Office Supplies,Storage,File Cabinet 3-Drawer,2,139.93,0,279.86,60.6
+ORD-0306,2026-03-02,North,Consumer,Furniture,Tables,Study Table,6,178.8,0.1,965.52,-13.0
+ORD-0151,2026-03-04,South,Home Office,Office Supplies,Storage,Label Organizer,3,18.82,0,56.46,16.56
+ORD-0219,2026-03-05,Central,Corporate,Technology,Accessories,USB-C Hub,2,49.93,0.1,89.87,12.77
+ORD-0283,2026-03-08,South,Home Office,Technology,Accessories,USB-C Hub,3,50.39,0.1,136.05,17.99
+ORD-0331,2026-03-10,Central,Consumer,Furniture,Tables,Study Table,6,171.53,0.1,926.26,71.61
+ORD-0138,2026-03-14,West,Consumer,Office Supplies,Paper,Notebook Pack,3,11.71,0.2,28.1,8.17
+ORD-0233,2026-03-14,South,Consumer,Office Supplies,Art,Marker Set,5,14.38,0.05,68.31,15.97
+ORD-0065,2026-03-15,East,Consumer,Office Supplies,Paper,Copy Paper A4 (5 ream),2,23.24,0.1,41.83,6.36
+ORD-0178,2026-03-16,South,Home Office,Office Supplies,Paper,Notebook Pack,1,11.82,0.15,10.05,2.15
+ORD-0137,2026-03-17,West,Corporate,Office Supplies,Paper,Copy Paper A4 (5 ream),4,23.79,0,95.16,25.26
+ORD-0211,2026-03-18,East,Consumer,Office Supplies,Paper,Copy Paper A4 (5 ream),2,24.55,0.05,46.64,11.79
+ORD-0280,2026-03-18,North,Consumer,Technology,Phones,Smartphone X1,4,702.83,0.15,2389.62,338.39
+ORD-0139,2026-03-19,Central,Consumer,Technology,Phones,Smartphone X1,1,715.69,0.2,572.55,127.31
+ORD-0298,2026-03-19,West,Home Office,Office Supplies,Paper,Copy Paper A4 (5 ream),4,24.57,0,98.28,27.19
+ORD-0271,2026-03-21,North,Home Office,Technology,Phones,Smartphone Lite,6,331.17,0.05,1887.67,437.17
+ORD-0074,2026-03-23,North,Corporate,Office Supplies,Storage,Label Organizer,6,18.56,0.15,94.66,25.59
+ORD-0152,2026-03-24,North,Corporate,Furniture,Tables,Standing Desk,1,456.05,0,456.05,22.84
+ORD-0059,2026-03-27,East,Home Office,Office Supplies,Paper,Notebook Pack,1,11.74,0.2,9.39,1.45
+ORD-0039,2026-03-29,North,Home Office,Office Supplies,Storage,File Cabinet 3-Drawer,5,137.99,0.2,551.96,56.26
+ORD-0114,2026-03-29,East,Corporate,Office Supplies,Paper,Copy Paper A4 (5 ream),3,23.52,0.15,59.98,17.54
+ORD-0057,2026-03-30,Central,Corporate,Office Supplies,Art,Marker Set,5,15.59,0.2,62.36,11.56
+ORD-0127,2026-03-31,East,Home Office,Office Supplies,Storage,File Cabinet 3-Drawer,4,143.94,0,575.76,69.02
+ORD-0135,2026-03-31,South,Corporate,Office Supplies,Paper,Notebook Pack,1,11.79,0,11.79,1.53
+ORD-0293,2026-04-02,Central,Consumer,Office Supplies,Art,Gel Pen Set,3,8.97,0.1,24.22,5.71
+ORD-0372,2026-04-03,East,Corporate,Office Supplies,Paper,Notebook Pack,1,11.65,0.05,11.07,2.64
+ORD-0386,2026-04-05,South,Consumer,Office Supplies,Paper,Copy Paper A4 (5 ream),2,25.13,0,50.26,13.15
+ORD-0058,2026-04-06,Central,Corporate,Technology,Computers,Tablet Mini,3,412.56,0,1237.68,142.91
+ORD-0191,2026-04-06,South,Home Office,Technology,Computers,Laptop Pro 14,3,1192.28,0.05,3398.0,256.13
+ORD-0194,2026-04-08,East,Home Office,Technology,Phones,Smartphone X1,2,695.16,0.2,1112.26,86.26
+ORD-0334,2026-04-10,South,Consumer,Technology,Accessories,Wireless Earbuds,5,123.26,0.15,523.86,101.22
+ORD-0284,2026-04-14,East,Home Office,Office Supplies,Storage,File Cabinet 3-Drawer,1,136.28,0,136.28,39.49
+ORD-0134,2026-04-15,West,Corporate,Office Supplies,Art,Marker Set,6,14.34,0,86.04,16.85
+ORD-0005,2026-04-16,Central,Corporate,Office Supplies,Storage,File Cabinet 3-Drawer,5,145.58,0,727.9,127.9
+ORD-0073,2026-04-16,East,Home Office,Technology,Accessories,USB-C Hub,6,48.68,0,292.08,60.39
+ORD-0221,2026-04-16,East,Home Office,Furniture,Tables,Standing Desk,5,461.12,0.05,2190.32,230.36
+ORD-0269,2026-04-16,North,Home Office,Technology,Accessories,USB-C Hub,5,51.4,0,257.0,27.03
+ORD-0318,2026-04-16,West,Consumer,Technology,Phones,Smartphone X1,1,729.02,0,729.02,66.78
+ORD-0263,2026-04-17,Central,Corporate,Office Supplies,Art,Marker Set,2,15.44,0.2,24.7,3.31
+ORD-0170,2026-04-18,South,Consumer,Office Supplies,Art,Marker Set,3,15.0,0.1,40.5,7.44
+ORD-0288,2026-04-18,North,Corporate,Technology,Computers,Laptop Pro 14,6,1191.62,0,7149.72,845.57
+ORD-0124,2026-04-21,North,Consumer,Technology,Computers,Laptop Pro 14,6,1216.89,0.05,6936.27,578.04
+ORD-0155,2026-04-21,Central,Home Office,Technology,Phones,Smartphone Lite,5,327.32,0.15,1391.11,340.59
+ORD-0343,2026-04-21,South,Home Office,Office Supplies,Storage,File Cabinet 3-Drawer,3,145.56,0.15,371.18,111.19
+ORD-0259,2026-04-23,Central,Corporate,Furniture,Tables,Study Table,5,176.48,0.2,705.92,15.75
+ORD-0064,2026-04-24,Central,Home Office,Office Supplies,Storage,File Cabinet 3-Drawer,2,139.47,0.15,237.1,66.72
+ORD-0084,2026-04-26,East,Corporate,Technology,Computers,Tablet Mini,4,392.64,0.1,1413.5,357.76
+ORD-0175,2026-04-26,East,Consumer,Furniture,Tables,Standing Desk,4,436.29,0.15,1483.39,-21.0
+ORD-0096,2026-04-27,South,Corporate,Office Supplies,Storage,File Cabinet 3-Drawer,3,136.68,0.1,369.04,86.37
+ORD-0227,2026-04-29,Central,Consumer,Technology,Accessories,USB-C Hub,1,50.33,0.2,40.26,2.46
+ORD-0216,2026-05-02,West,Home Office,Furniture,Tables,Study Table,1,175.98,0.05,167.18,-1.35
+ORD-0182,2026-05-06,West,Consumer,Technology,Computers,Tablet Mini,6,411.43,0,2468.58,179.27
+ORD-0257,2026-05-06,South,Consumer,Office Supplies,Art,Gel Pen Set,2,8.82,0.05,16.76,4.72
+ORD-0115,2026-05-10,East,Home Office,Furniture,Chairs,Mesh Task Chair,1,186.76,0,186.76,7.81
+ORD-0305,2026-05-12,Central,Home Office,Technology,Accessories,Wireless Earbuds,2,133.07,0,266.14,67.27
+ORD-0063,2026-05-15,East,Home Office,Office Supplies,Art,Gel Pen Set,2,8.94,0.05,16.99,1.8
+ORD-0266,2026-05-15,North,Home Office,Office Supplies,Art,Marker Set,1,15.05,0,15.05,2.74
+ORD-0085,2026-05-19,South,Home Office,Technology,Phones,Smartphone Lite,1,333.26,0.15,283.27,20.03
+ORD-0393,2026-05-19,South,Corporate,Furniture,Tables,Study Table,6,171.81,0.2,824.69,118.57
+ORD-0106,2026-05-23,North,Corporate,Office Supplies,Art,Gel Pen Set,1,9.0,0,9.0,1.96
+ORD-0337,2026-05-24,Central,Consumer,Office Supplies,Art,Gel Pen Set,4,8.87,0.15,30.16,6.03
+ORD-0371,2026-05-24,East,Consumer,Office Supplies,Art,Gel Pen Set,2,9.22,0.05,17.52,2.59
+ORD-0101,2026-05-26,West,Corporate,Furniture,Chairs,Ergo Office Chair,6,249.22,0.05,1420.55,35.07
+ORD-0262,2026-05-27,West,Home Office,Technology,Accessories,Wireless Earbuds,5,134.72,0.2,538.88,68.71
+ORD-0015,2026-05-28,East,Home Office,Technology,Computers,Tablet Mini,2,415.46,0.15,706.28,165.34
+ORD-0214,2026-05-28,West,Home Office,Technology,Phones,Smartphone Lite,1,313.83,0,313.83,63.62
+ORD-0236,2026-05-30,East,Corporate,Furniture,Chairs,Mesh Task Chair,6,192.6,0.05,1097.82,107.3
+ORD-0341,2026-05-30,North,Corporate,Office Supplies,Storage,File Cabinet 3-Drawer,6,134.54,0,807.24,210.58
+ORD-0231,2026-06-01,South,Home Office,Furniture,Tables,Standing Desk,4,444.9,0.05,1690.62,-12.63
+ORD-0347,2026-06-02,Central,Consumer,Office Supplies,Paper,Copy Paper A4 (5 ream),2,24.77,0.2,39.63,4.56
+ORD-0049,2026-06-04,East,Home Office,Office Supplies,Paper,Notebook Pack,3,11.89,0.2,28.54,5.15
+ORD-0157,2026-06-04,East,Corporate,Office Supplies,Paper,Notebook Pack,1,11.95,0.05,11.35,1.22
+ORD-0165,2026-06-05,South,Corporate,Office Supplies,Art,Marker Set,3,14.79,0,44.37,6.04
+ORD-0012,2026-06-06,South,Home Office,Furniture,Chairs,Ergo Office Chair,4,255.37,0,1021.48,145.28
+ORD-0045,2026-06-06,North,Consumer,Technology,Accessories,USB-C Hub,4,51.36,0.2,164.35,27.49
+ORD-0052,2026-06-08,Central,Home Office,Furniture,Tables,Standing Desk,4,443.84,0.2,1420.29,-18.52
+ORD-0095,2026-06-16,Central,Corporate,Technology,Phones,Smartphone Lite,6,342.69,0.1,1850.53,178.2
+ORD-0384,2026-06-20,Central,Consumer,Office Supplies,Paper,Notebook Pack,4,12.22,0.15,41.55,11.94
+ORD-0264,2026-06-21,North,Corporate,Technology,Computers,Laptop Pro 14,1,1252.38,0,1252.38,242.51
+ORD-0324,2026-06-28,East,Home Office,Office Supplies,Paper,Copy Paper A4 (5 ream),5,24.26,0,121.3,16.11
+ORD-0169,2026-07-01,South,Corporate,Furniture,Tables,Standing Desk,2,480.37,0.05,912.7,115.8
+ORD-0290,2026-07-02,East,Home Office,Furniture,Tables,Study Table,5,177.54,0.2,710.16,-16.08
+ORD-0316,2026-07-02,West,Corporate,Furniture,Tables,Standing Desk,4,480.49,0,1921.96,259.41
+ORD-0390,2026-07-03,Central,Home Office,Office Supplies,Paper,Notebook Pack,3,11.72,0.1,31.64,7.31
+ORD-0014,2026-07-04,South,Corporate,Office Supplies,Paper,Copy Paper A4 (5 ream),3,23.62,0.2,56.69,9.0
+ORD-0238,2026-07-05,Central,Consumer,Office Supplies,Art,Marker Set,6,15.39,0,92.34,21.8
+ORD-0023,2026-07-07,West,Consumer,Office Supplies,Storage,File Cabinet 3-Drawer,2,145.05,0.2,232.08,49.71
+ORD-0027,2026-07-08,South,Corporate,Office Supplies,Paper,Copy Paper A4 (5 ream),1,25.02,0,25.02,6.75
+ORD-0317,2026-07-15,East,Home Office,Furniture,Tables,Study Table,5,180.18,0,900.9,60.42
+ORD-0376,2026-07-15,West,Home Office,Technology,Computers,Laptop Pro 14,1,1210.27,0.05,1149.76,210.09
+ORD-0019,2026-07-17,South,Home Office,Technology,Computers,Tablet Mini,2,400.1,0.05,760.19,137.84
+ORD-0201,2026-07-19,North,Home Office,Technology,Accessories,Wireless Earbuds,3,130.61,0,391.83,71.66
+ORD-0297,2026-07-20,South,Corporate,Technology,Computers,Laptop Pro 14,2,1206.18,0.05,2291.74,576.81
+ORD-0079,2026-07-21,East,Corporate,Office Supplies,Storage,Label Organizer,5,18.86,0.05,89.58,22.32
+ORD-0083,2026-07-21,West,Consumer,Furniture,Chairs,Ergo Office Chair,3,260.06,0.2,624.14,60.9
+ORD-0261,2026-07-21,South,Corporate,Technology,Phones,Smartphone Lite,5,336.24,0.15,1429.02,170.11
+ORD-0036,2026-07-22,East,Consumer,Office Supplies,Art,Gel Pen Set,3,8.64,0.2,20.74,5.72
+ORD-0304,2026-07-23,West,Home Office,Technology,Accessories,Wireless Earbuds,2,126.28,0.1,227.3,22.14
+ORD-0011,2026-07-29,Central,Corporate,Furniture,Chairs,Ergo Office Chair,5,255.15,0.05,1211.96,67.49
+ORD-0272,2026-08-04,East,Home Office,Technology,Phones,Smartphone X1,4,667.3,0.05,2535.74,189.85
+ORD-0274,2026-08-04,South,Home Office,Furniture,Chairs,Ergo Office Chair,4,258.87,0.2,828.38,30.11
+ORD-0364,2026-08-05,West,Home Office,Technology,Computers,Tablet Mini,5,401.52,0,2007.6,196.04
+ORD-0075,2026-08-07,East,Consumer,Furniture,Chairs,Mesh Task Chair,5,186.71,0.2,746.84,-18.12
+ORD-0312,2026-08-10,North,Consumer,Furniture,Tables,Study Table,3,187.69,0.15,478.61,50.67
+ORD-0370,2026-08-10,Central,Consumer,Technology,Computers,Laptop Pro 14,4,1142.93,0.15,3885.96,701.33
+ORD-0094,2026-08-13,East,Home Office,Technology,Phones,Smartphone X1,5,733.92,0,3669.6,713.58
+ORD-0250,2026-08-13,East,Consumer,Office Supplies,Storage,File Cabinet 3-Drawer,3,140.36,0.15,357.92,83.93
+ORD-0203,2026-08-14,Central,Home Office,Technology,Phones,Smartphone X1,3,678.79,0.2,1629.1,284.16
+ORD-0006,2026-08-15,East,Consumer,Office Supplies,Art,Marker Set,2,14.35,0.2,22.96,5.33
+ORD-0208,2026-08-15,Central,Corporate,Technology,Phones,Smartphone Lite,6,318.8,0.05,1817.16,166.94
+ORD-0314,2026-08-15,North,Home Office,Furniture,Tables,Standing Desk,6,464.87,0.05,2649.76,119.33
+ORD-0181,2026-08-19,East,Home Office,Technology,Computers,Laptop Pro 14,6,1155.05,0.05,6583.78,858.92
+ORD-0355,2026-08-20,North,Consumer,Office Supplies,Art,Gel Pen Set,5,9.38,0.05,44.56,5.12
+ORD-0310,2026-08-26,West,Consumer,Technology,Phones,Smartphone X1,6,724.24,0.05,4128.17,751.54
+ORD-0089,2026-09-01,East,Home Office,Technology,Accessories,USB-C Hub,4,46.71,0.05,177.5,20.88
+ORD-0013,2026-09-03,Central,Corporate,Technology,Computers,Tablet Mini,1,394.28,0.1,354.85,91.99
+ORD-0377,2026-09-14,South,Corporate,Technology,Accessories,Wireless Earbuds,4,123.24,0,492.96,62.22
+ORD-0008,2026-09-16,West,Corporate,Office Supplies,Storage,File Cabinet 3-Drawer,6,139.47,0,836.82,124.65
+ORD-0143,2026-09-16,East,Corporate,Office Supplies,Art,Gel Pen Set,6,8.79,0.2,42.19,5.74
+ORD-0054,2026-09-18,South,Home Office,Technology,Phones,Smartphone Lite,1,326.19,0.1,293.57,54.59
+ORD-0301,2026-09-18,West,Home Office,Office Supplies,Storage,Label Organizer,4,18.27,0.15,62.12,10.59
+ORD-0197,2026-09-19,West,Home Office,Furniture,Tables,Standing Desk,1,450.25,0,450.25,76.51
+ORD-0158,2026-09-22,North,Corporate,Technology,Computers,Laptop Pro 14,5,1185.15,0.15,5036.89,886.82
+ORD-0188,2026-09-22,North,Consumer,Furniture,Chairs,Mesh Task Chair,4,191.64,0.05,728.23,93.43
+ORD-0302,2026-09-22,South,Corporate,Technology,Computers,Tablet Mini,5,405.87,0,2029.35,248.87
+ORD-0109,2026-09-25,South,Home Office,Furniture,Tables,Standing Desk,1,465.02,0,465.02,71.7
+ORD-0032,2026-09-27,East,Corporate,Technology,Computers,Laptop Pro 14,1,1217.87,0.1,1096.08,189.67
+ORD-0112,2026-09-27,South,Corporate,Technology,Phones,Smartphone Lite,6,328.92,0,1973.52,348.59
+ORD-0034,2026-09-29,East,Consumer,Technology,Phones,Smartphone Lite,5,314.96,0,1574.8,161.62

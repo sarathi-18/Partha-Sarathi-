@@ -1,0 +1,6 @@
+{
+  "name": "Sales Intelligence Studio",
+  "description": "Interactive Power BI-style analytics dashboard for exploring regional, product, segment, and discount profitability across retail sales datasets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
